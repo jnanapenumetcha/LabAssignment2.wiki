@@ -10,7 +10,7 @@ The screenshots below are the pages created :
 
 Login page :
  
-![login_page](https://github.com/jnanapenumetcha/LabAssignment2/blob/master/Documentation/Images/login_page.pdf)
+![](https://github.com/jnanapenumetcha/LabAssignment2/blob/master/Documentation/Images/login_page.pdf)
 
 The username and password fields have been made mandatory so that the user cannot enter the home page with empty text fields.
  
