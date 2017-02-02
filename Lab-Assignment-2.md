@@ -46,7 +46,12 @@ The directions as per the start and end points have been displayed.
 
 Checked the quality of code using the JavaScript Code Quality Tool JSLint
 http://www.jslint.com/
+
+[jslint](https://github.com/jnanapenumetcha/LabAssignment2/blob/master/Documentation/Images/jslint.pdf)
+
 Local Storage has been used for storing the details of the new user.
+
+[localstorage](https://github.com/jnanapenumetcha/LabAssignment2/blob/master/Documentation/Images/localstorage.pdf)
 
 Thank you..!
 
